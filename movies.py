@@ -18,7 +18,7 @@ if choice.lower() == "f":
     plt.show() #displays the bar chart!
 
 elif choice.lower() == "s":
-    choice_rating = input("movies less than 7.5 (less) or greater than 7.5? (greater)")
+    choice_rating = input("movies with a rating of less than 7.5 (less) or greater than 7.5? (greater)")
     if choice_rating.lower() == "less":
         filtered_df = df[df["Rating"]<7.5]
         df_plot = filtered_df.plot(kind="bar", title="IMDB ratings of 35 Disney movies from 1937 to 2026 with a rating of <7.5 ", x="Movie Title", y="Rating", color='blue', figsize=(10, 12))
