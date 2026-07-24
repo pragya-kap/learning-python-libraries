@@ -33,4 +33,4 @@ elif choice.lower() == "s":
 elif choice.lower() == "o":
     print(df)
 
-"Data Courtesy of https://www.imdb.com/list/ls527908511"
+#Data Courtesy of https://www.imdb.com/list/ls527908511
