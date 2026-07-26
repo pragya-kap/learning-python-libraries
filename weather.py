@@ -1,3 +1,4 @@
+#plotting a line graph of weather data from the past week
 import matplotlib.pyplot as plt
 import numpy as np
 temperatures = [91,93,96,89,90,91,87,84]
